@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "297400418974",
+    "project_id": "ceramicalc2",
+    "storage_bucket": "ceramicalc2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297400418974:android:99e27dada2e7a504ed718f",
+        "android_client_info": {
+          "package_name": "com.ceramicalc.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "297400418974-0edlnske8giea5tjjshugf5k96ctc25n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXW9YKqE7BXXX7pigdnJK_9rE7FlvU9UE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "297400418974-0edlnske8giea5tjjshugf5k96ctc25n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "297400418974-75je18mq50t09ivmk9ntjsvqk6m0t91s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ceramicalc.ceramicalc"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:297400418974:android:63089ffbb527349eed718f",
+        "android_client_info": {
+          "package_name": "com.ceramicalc.ceramicalc"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "297400418974-0edlnske8giea5tjjshugf5k96ctc25n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXW9YKqE7BXXX7pigdnJK_9rE7FlvU9UE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "297400418974-0edlnske8giea5tjjshugf5k96ctc25n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "297400418974-75je18mq50t09ivmk9ntjsvqk6m0t91s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.ceramicalc.ceramicalc"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
